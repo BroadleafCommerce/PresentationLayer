@@ -5,14 +5,14 @@
     <parent>
         <groupId>org.broadleafcommerce</groupId>
         <artifactId>broadleaf-module-parent</artifactId>
-        <version>4.1.0-SNAPSHOT</version>
+        <version>4.1.0-GA</version>
     </parent>
 
     <name>BroadleafCommerce Presentation Parent</name>
     <description>BroadleafCommerce Presentation layer codebase</description>
     <groupId>org.broadleafcommerce</groupId>
     <artifactId>broadleaf-presentation</artifactId>
-    <version>3.1.0-SNAPSHOT</version>
+    <version>3.1.1-SNAPSHOT</version>
     <packaging>pom</packaging>
     <url>https://www.broadleafcommerce.com</url>
 
@@ -20,7 +20,7 @@
         <project.uri>${project.baseUri}</project.uri>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <blc.version>7.1.1-SNAPSHOT</blc.version>
-        <broadleaf-common-presentation.version>2.1.0-SNAPSHOT</broadleaf-common-presentation.version>
+        <broadleaf-common-presentation.version>2.1.0-GA</broadleaf-common-presentation.version>
     </properties>
     <scm>
         <connection>scm:git:git@github.com:BroadleafCommerce/PresentationLayer.git</connection>
